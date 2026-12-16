@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh api *)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "@21st-dev/magic",
+    "chrome-devtools"
+  ],
+  "enableAllProjectMcpServers": true
+}

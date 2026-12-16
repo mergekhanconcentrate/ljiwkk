@@ -1,0 +1,297 @@
+[
+  {
+    "invoice_id": "INV-1782406200738-F43E",
+    "date": "2026-06-25T00:00:00.000Z",
+    "date_formatted": "၂၅/၆/၂၀၂၆",
+    "farmer": {
+      "name": "Daw Aye"
+    },
+    "bean_rows": [
+      {
+        "beanTypeId": "b1",
+        "beanName": "ပဲတီစိမ်း",
+        "standardWeight": 56.25,
+        "vissPerBag": 30.5,
+        "numberOfBags": 100,
+        "extraViss": 0,
+        "price": 265000,
+        "totalViss": 3050,
+        "value": 14368889
+      },
+      {
+        "beanTypeId": "948dc82f-5ec3-40e1-97b5-eed1b2d83a61",
+        "beanName": "နှမ်း",
+        "standardWeight": 45,
+        "vissPerBag": 25,
+        "numberOfBags": 49,
+        "extraViss": 23,
+        "price": 365000,
+        "totalViss": 1248,
+        "value": 10122667
+      },
+      {
+        "beanTypeId": "b1",
+        "beanName": "ပဲတီစိမ်း",
+        "standardWeight": 56.25,
+        "vissPerBag": 30,
+        "numberOfBags": 199,
+        "extraViss": 25,
+        "price": 255000,
+        "totalViss": 5995,
+        "value": 27177333
+      }
+    ],
+    "bean": {
+      "name": "ပဲတီစိမ်း, နှမ်း, ပဲတီစိမ်း"
+    },
+    "weight": {
+      "total_bags": 348,
+      "total_viss": 10293
+    },
+    "pricing": {
+      "base_amount": 51668889
+    },
+    "deductions": {
+      "items": [
+        {
+          "key": "labor",
+          "label": "လုပ်သားခ",
+          "type": "per_bag",
+          "amount": 400,
+          "total": 139200
+        },
+        {
+          "key": "service",
+          "label": "ပွဲခ",
+          "type": "percent",
+          "amount": 1,
+          "total": 516689
+        }
+      ],
+      "total": 655889
+    },
+    "summary": {
+      "base_amount": 51668889,
+      "total_deductions": 655889,
+      "final_amount": 51013000
+    },
+    "paid_amount": 51013000
+  },
+  {
+    "invoice_id": "INV-1782406860924-3CA2",
+    "date": "2026-06-25T00:00:00.000Z",
+    "date_formatted": "၂၅/၆/၂၀၂၆",
+    "farmer": {
+      "name": "U Maung"
+    },
+    "bean_rows": [
+      {
+        "beanTypeId": "b4",
+        "beanName": "ပဲစင်းငုံ",
+        "standardWeight": 60,
+        "vissPerBag": 30,
+        "numberOfBags": 100,
+        "extraViss": 0,
+        "price": 285000,
+        "totalViss": 3000,
+        "value": 14250000
+      }
+    ],
+    "bean": {
+      "name": "ပဲစင်းငုံ"
+    },
+    "weight": {
+      "total_bags": 100,
+      "total_viss": 3000
+    },
+    "pricing": {
+      "base_amount": 14250000
+    },
+    "deductions": {
+      "items": [
+        {
+          "key": "labor",
+          "label": "လုပ်သားခ",
+          "type": "per_bag",
+          "amount": 600,
+          "total": 60000
+        },
+        {
+          "key": "service",
+          "label": "ပွဲခ",
+          "type": "percent",
+          "amount": 1,
+          "total": 142500
+        }
+      ],
+      "total": 202500
+    },
+    "summary": {
+      "base_amount": 14250000,
+      "total_deductions": 202500,
+      "final_amount": 14047500
+    },
+    "paid_amount": 14047500
+  },
+  {
+    "invoice_id": "INV-1782408184877-5378",
+    "date": "2026-06-24T00:00:00.000Z",
+    "date_formatted": "၂၄/၆/၂၀၂၆",
+    "farmer": {
+      "name": "Daw Khin"
+    },
+    "bean_rows": [
+      {
+        "beanTypeId": "b2",
+        "beanName": "ကုလားပဲအဝါ",
+        "standardWeight": 56.25,
+        "vissPerBag": 30.75,
+        "numberOfBags": 49,
+        "extraViss": 22.5,
+        "price": 220000,
+        "totalViss": 1529.25,
+        "value": 5981067
+      }
+    ],
+    "bean": {
+      "name": "ကုလားပဲအဝါ"
+    },
+    "weight": {
+      "total_bags": 49,
+      "total_viss": 1529.25
+    },
+    "pricing": {
+      "base_amount": 5981067
+    },
+    "deductions": {
+      "items": [
+        {
+          "key": "labor",
+          "label": "လုပ်သားခ",
+          "type": "per_bag",
+          "amount": 400,
+          "total": 19600
+        },
+        {
+          "key": "service",
+          "label": "ပွဲခ",
+          "type": "percent",
+          "amount": 1,
+          "total": 59811
+        }
+      ],
+      "total": 79411
+    },
+    "summary": {
+      "base_amount": 5981067,
+      "total_deductions": 79411,
+      "final_amount": 5901656
+    },
+    "paid_amount": 5901656
+  },
+  {
+    "invoice_id": "INV-1782408497344-9236",
+    "date": "2026-06-24T00:00:00.000Z",
+    "date_formatted": "၂၄/၆/၂၀၂၆",
+    "farmer": {
+      "name": "Daw Htay"
+    },
+    "bean_rows": [
+      {
+        "beanTypeId": "b11",
+        "beanName": "ပဲတီစိမ်း",
+        "standardWeight": 56.25,
+        "vissPerBag": 30.5,
+        "numberOfBags": 48,
+        "extraViss": 0,
+        "price": 270000,
+        "totalViss": 1464,
+        "value": 7027200
+      }
+    ],
+    "bean": {
+      "name": "ပဲတီစိမ်း"
+    },
+    "weight": {
+      "total_bags": 48,
+      "total_viss": 1464
+    },
+    "pricing": {
+      "base_amount": 7027200
+    },
+    "deductions": {
+      "items": [
+        {
+          "key": "labor",
+          "label": "လုပ်သားခ",
+          "type": "per_bag",
+          "amount": 400,
+          "total": 19200
+        },
+        {
+          "key": "service",
+          "label": "ပွဲခ",
+          "type": "percent",
+          "amount": 1,
+          "total": 70272
+        }
+      ],
+      "total": 89472
+    },
+    "summary": {
+      "base_amount": 7027200,
+      "total_deductions": 89472,
+      "final_amount": 6937728
+    },
+    "paid_amount": 6937728
+  },
+  {
+    "invoice_id": "INV-1782408557331-955E",
+    "date": "2026-06-25T00:00:00.000Z",
+    "date_formatted": "၂၅/၆/၂၀၂၆",
+    "farmer": {
+      "name": "Daw Hla"
+    },
+    "bean_rows": [
+      {
+        "beanTypeId": "b11",
+        "beanName": "ပဲတီစိမ်း",
+        "standardWeight": 56.25,
+        "vissPerBag": 30,
+        "numberOfBags": 20,
+        "extraViss": 0,
+        "price": 220000,
+        "totalViss": 600,
+        "value": 2346667
+      }
+    ],
+    "bean": {
+      "name": "ပဲတီစိမ်း"
+    },
+    "weight": {
+      "total_bags": 20,
+      "total_viss": 600
+    },
+    "pricing": {
+      "base_amount": 2346667
+    },
+    "deductions": {
+      "items": [
+        {
+          "key": "labor",
+          "label": "လုပ်သားခ",
+          "type": "per_bag",
+          "amount": 400,
+          "total": 8000
+        }
+      ],
+      "total": 8000
+    },
+    "summary": {
+      "base_amount": 2346667,
+      "total_deductions": 8000,
+      "final_amount": 2338667
+    },
+    "paid_amount": 2338667
+  }
+]
